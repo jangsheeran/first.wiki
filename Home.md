@@ -1,8 +1,8 @@
 Welcome to the first wiki!
 
 
-({c언어 주요 문법 정리})
-
+[[c언어 주요 문법 정리]]
+[c언어 주요 문법 정리합니다. 제발 확인해주세요~]
 
 
 [클립하면 담음으로 이동함.](https://www.daum.net)
